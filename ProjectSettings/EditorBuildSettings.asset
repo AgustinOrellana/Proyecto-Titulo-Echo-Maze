@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Intro.unity
+    guid: 1c69850298be05e4b97bf95bfcc6fd1c
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Tutorial.unity
+    guid: 20ad15a442399ac4496b003cb4b0173f
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Nivel1.unity
+    guid: fe9cbd76782266840a5926631ee617a0
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Nivel2.unity
+    guid: c71f3b021aa22d2488d8a160765c6740
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Nivel3.unity
+    guid: 1e14c3b4163ed224d86537e90ef31d5e
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Nivel4.unity
+    guid: 8cf1faccd73b6b64aa44c7d1ee0cefe9
+  - enabled: 1
+    path: Assets/Scenes/Niveles/Nivel5.unity
+    guid: 057aec7d8eea6ae408039f18371b52c6
+  - enabled: 1
+    path: Assets/Scenes/Niveles/PantallaMuerte.unity
+    guid: 9d800380bcbeb5441bbd598ce0c6d5df
+  - enabled: 1
+    path: Assets/Scenes/Niveles/PantallaVictoria.unity
+    guid: 94ebdebe9c4da44418f7b8d3bcf83590
+  m_configObjects: {}
